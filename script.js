@@ -1,29 +1,29 @@
 // TROQUE pelo WhatsApp da Erika: 55 + DDD + número, só dígitos
 var WHATSAPP = "5597984402856";
 
-// Para colocar foto, acrescente img:"fotos/nome-da-foto.jpg", na linha do produto
+// Para colocar foto, acrescente img:"nome-da-foto.jpg", na linha do produto
 var P = [
- {id:1,t:"rasteira",n:"Rasteira Beira Rio ",c:"Nude",p:100.0,col:"#d9a58c",s:[36], img:"fotos/beira-nude.jpeg" },
- {id:2,t:"rasteira",n:"Rasteira Beira Rio ",c:"Preta",p:100.0,col:"#c9a24b",s:[37], img:"fotos/beira-preta.jpeg"},
- {id:3,t:"rasteira",n:"Rasteira Beira Rio ",c:"Marron",p:100.0,col:"#2b2b33",s:[36],img:"fotos/beira-rio.jpeg"},
- {id:4,t:"salto",n:"Salto bloco baixo ",c:"Preto com Estrela Dourada",p:145.0,col:"#e0366a",s:[34], img:"fotos/rasteira-preta.jpeg"},
- {id:5,t:"salto",n:"Salto bloco baixo ",c:"Nude com Estrela Dourada",p:145.0,col:"#2b2b33",s:[34],img:"fotos/salto-nude.jpeg"},
- {id:6,t:"salto",n:"Salto bloco baixo ",c:"Preto Duas tiras com strass e bico quadrado",p:145.0,col:"#d9a58c",s:[34],img:"fotos/salto-preto .jpeg"},
- {id:7,t:"salto",n:"Salto bloco baixo ",c:"Rose Gold Tiras com strass e fechamento no tornozelo",p:145.0,col:"#c9a24b",s:[36],img:"fotos/salto-rose-gold.jpeg"},
- {id:8,t:"salto",n:"Salto bloco baixo ",c:"Slide Rosé Tiras largas com pedrarias brilhantes",p:145.0,col:"#8a1f3f",s:[34],img:"fotos/salto-gold.jpeg"},
- {id:9,t:"salto",n:"Salto bloco baixo ",c:"Slide Preto Tiras largas com detalhes em strass e bico quadrado",p:145.0,col:"#8a1f3f",s:[35],img:"fotos/salto-pretoo.jpeg"},
- {id:10,t:"salto",n:"Salto bloco baixo ",c:"Slide Marron com detalhe Dourado",p:145.0,col:"#8a1f3f",s:[37],img:"fotos/salto-marron.jpeg"},
- {id:11,t:"rasteira",n:"Rasteira Taty ",c:"Nude com strass Tiras cruzadas com pedrarias brilhantes",p:98.0,col:"#8a1f3f",s:[36],img:"fotos/nude-taty.jpeg"},
- {id:12,t:"rasteira",n:"Rasteira Taty ",c:"Caramelo Tiras cruzadas com pedrarias coloridas",p:98.0,col:"#8a1f3f",s:[36],img:"fotos/rasteira-colorida.jpeg"},
- {id:13,t:"rasteira",n:"Rasteira Taty ",c:"Rosé Tiras cruzadas delicadas com detalhes em strass",p:98.0,col:"#8a1f3f",s:[36], img:"fotos/rose-dd.jpeg"},
- {id:14,t:"rasteira",n:"Rasteira Taty ",c:"Dourada' Tiras finas com acabamento metalizado",p:98.0,col:"#8a1f3f",s:[38],img:"fotos/dourada.jpeg"},
- {id:15,t:"rasteira",n:"Rasteira Taty ",c:"Slide Nude Tira larga com detalhe Dourado com aplicações de triângulo",p:98.0,col:"#8a1f3f",s:[35],img:"fotos/rasteira-rose.jpeg"},
- {id:16,t:"rasteira",n:"Rasteira Taty ",c:"Preta com pedrarias coloridas Tiras cruzadas",p:98.0,col:"#8a1f3f",s:[36],img:"fotos/preto-colorido.jpeg"},
- {id:17,t:"rasteira",n:"Rasteira Taty ",c:"Preta com strass Modelo de dedo com detalhes brilhante na cabedal ",p:98.0,col:"#8a1f3f",s:[36],img:"fotos/dedo.jpeg"},
- {id:18,t:"salto",n:"Salto grosso médio ",c:"Preto Tamanco bico quadrado e tira larga frontal",p:145.0,col:"#8a1f3f",s:[37],img:"fotos/salto-grosso.jpeg"},
- {id:19,t:"salto",n:"Salto grosso médio ",c:"Preto Tiras no tornozelo e detalhe metálico frontal",p:145.0,col:"#8a1f3f",s:[37],img:"fotos/salto-grosso2.jpeg"},
- {id:20,t:"havaianas",n:"havaianas ",c:"Preto",p:30.0,col:"#8a1f3f",s:["33-34"],img:"fotos/havaiana-preta.jpeg"},
- {id:21,t:"havaianas",n:"havaianas ",c:"Marron",p:30.0,col:"#8a1f3f",s:["35-36"],img:"fotos/havaiana-marron.jpeg"},
+ {id:1,t:"rasteira",n:"Rasteira Beira Rio ",c:"Nude",p:100.0,col:"#d9a58c",s:[36], img:"beira-nude.jpeg" },
+ {id:2,t:"rasteira",n:"Rasteira Beira Rio ",c:"Preta",p:100.0,col:"#c9a24b",s:[37], img:"beira-preta.jpeg"},
+ {id:3,t:"rasteira",n:"Rasteira Beira Rio ",c:"Marron",p:100.0,col:"#2b2b33",s:[36],img:"beira-rio.jpeg"},
+ {id:4,t:"salto",n:"Salto bloco baixo ",c:"Preto com Estrela Dourada",p:145.0,col:"#e0366a",s:[34], img:"rasteira-preta.jpeg"},
+ {id:5,t:"salto",n:"Salto bloco baixo ",c:"Nude com Estrela Dourada",p:145.0,col:"#2b2b33",s:[34],img:"salto-nude.jpeg"},
+ {id:6,t:"salto",n:"Salto bloco baixo ",c:"Preto Duas tiras com strass e bico quadrado",p:145.0,col:"#d9a58c",s:[34],img:"salto-preto .jpeg"},
+ {id:7,t:"salto",n:"Salto bloco baixo ",c:"Rose Gold Tiras com strass e fechamento no tornozelo",p:145.0,col:"#c9a24b",s:[36],img:"salto-rose-gold.jpeg"},
+ {id:8,t:"salto",n:"Salto bloco baixo ",c:"Slide Rosé Tiras largas com pedrarias brilhantes",p:145.0,col:"#8a1f3f",s:[34],img:"salto-gold.jpeg"},
+ {id:9,t:"salto",n:"Salto bloco baixo ",c:"Slide Preto Tiras largas com detalhes em strass e bico quadrado",p:145.0,col:"#8a1f3f",s:[35],img:"salto-pretoo.jpeg"},
+ {id:10,t:"salto",n:"Salto bloco baixo ",c:"Slide Marron com detalhe Dourado",p:145.0,col:"#8a1f3f",s:[37],img:"salto-marron.jpeg"},
+ {id:11,t:"rasteira",n:"Rasteira Taty ",c:"Nude com strass Tiras cruzadas com pedrarias brilhantes",p:98.0,col:"#8a1f3f",s:[36],img:"nude-taty.jpeg"},
+ {id:12,t:"rasteira",n:"Rasteira Taty ",c:"Caramelo Tiras cruzadas com pedrarias coloridas",p:98.0,col:"#8a1f3f",s:[36],img:"rasteira-colorida.jpeg"},
+ {id:13,t:"rasteira",n:"Rasteira Taty ",c:"Rosé Tiras cruzadas delicadas com detalhes em strass",p:98.0,col:"#8a1f3f",s:[36], img:"rose-dd.jpeg"},
+ {id:14,t:"rasteira",n:"Rasteira Taty ",c:"Dourada' Tiras finas com acabamento metalizado",p:98.0,col:"#8a1f3f",s:[38],img:"dourada.jpeg"},
+ {id:15,t:"rasteira",n:"Rasteira Taty ",c:"Slide Nude Tira larga com detalhe Dourado com aplicações de triângulo",p:98.0,col:"#8a1f3f",s:[35],img:"rasteira-rose.jpeg"},
+ {id:16,t:"rasteira",n:"Rasteira Taty ",c:"Preta com pedrarias coloridas Tiras cruzadas",p:98.0,col:"#8a1f3f",s:[36],img:"preto-colorido.jpeg"},
+ {id:17,t:"rasteira",n:"Rasteira Taty ",c:"Preta com strass Modelo de dedo com detalhes brilhante na cabedal ",p:98.0,col:"#8a1f3f",s:[36],img:"dedo.jpeg"},
+ {id:18,t:"salto",n:"Salto grosso médio ",c:"Preto Tamanco bico quadrado e tira larga frontal",p:145.0,col:"#8a1f3f",s:[37],img:"salto-grosso.jpeg"},
+ {id:19,t:"salto",n:"Salto grosso médio ",c:"Preto Tiras no tornozelo e detalhe metálico frontal",p:145.0,col:"#8a1f3f",s:[37],img:"salto-grosso2.jpeg"},
+ {id:19,t:"salto",n:"Salto grosso médio ",c:"Preto Tiras no tornozelo e detalhe metálico frontal",p:145.0,col:"#8a1f3f",s:[37],img:"salto-grosso2.jpeg"},
+ 
 ];
 var cart = [], filter = "todas";
 var $ = function(i){return document.getElementById(i)};

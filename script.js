@@ -23,8 +23,8 @@ var P = [
  {id:18,t:"salto",n:"Salto grosso médio ",c:"Preto Tamanco bico quadrado e tira larga frontal",p:145.0,col:"#8a1f3f",s:[37],img:"salto-grosso.jpeg"},
  {id:19,t:"salto",n:"Salto grosso médio ",c:"Preto Tiras no tornozelo e detalhe metálico frontal",p:145.0,col:"#8a1f3f",s:[37],img:"salto-grosso2.jpeg"},
  {id:19,t:"salto",n:"Salto grosso médio ",c:"Preto Tiras no tornozelo e detalhe metálico frontal",p:145.0,col:"#8a1f3f",s:[37],img:"salto-grosso2.jpeg"},
- {id:20,t:"Havaianas",n:"Havaianas ",c:"Preto",p:30.0,col:"#8a1f3f",s:["33-34"],img:"havaiana-preta.jpeg"},
- {id:21,t:"Havaianas",n:"Havaianas ",c:"Marron",p:30.0,col:"#8a1f3f",s:["35-36"],img:"havaiana-marron.jpeg"},
+ {id:20,t:"havaianas",n:"Havaianas ",c:"Preto",p:30.0,col:"#8a1f3f",s:["33-34"],img:"havaiana-preta.jpeg"},
+ {id:21,t:"havaianas",n:"Havaianas ",c:"Marron",p:30.0,col:"#8a1f3f",s:["35-36"],img:"havaiana-marron.jpeg"},
 ];
 var cart = [], filter = "todas";
 var $ = function(i){return document.getElementById(i)};
